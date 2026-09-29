@@ -30,11 +30,15 @@ const translations = {
       "A focused project showcasing product sense, frontend craftsmanship, and attention to user experience.",
     "speedtrap.link": "Open live project <svg class=\"link-icon\" aria-hidden=\"true\" viewBox=\"0 0 14 14\"><path d=\"M4 10 10 4M5 4h5v5\" /></svg>",
     "speedtrap.github": "View on GitHub <svg class=\"link-icon\" aria-hidden=\"true\" viewBox=\"0 0 14 14\"><path d=\"M4 10 10 4M5 4h5v5\" /></svg>",
-    "tilbud.type": "Bachelor Project · Netic A/S",
+    "tilbud.type": "Bachelor Project · Netic A/S · Feb–Jun 2026",
     "tilbud.title": "Proposal Assistant",
     "tilbud.desc":
-      "Model-agnostic RAG architecture for automating proposal responses with quality and traceability in focus.",
+      "Designed and built a model-agnostic RAG solution to automate proposal responses at Netic. Worked with Python and C#, semantic search in MongoDB Atlas, and chunking and retrieval strategies focused on output quality and traceability. Led technical research, architecture, and implementation in a two-person team.",
     "tilbud.link": "Talk to me about this project <svg class=\"link-icon\" aria-hidden=\"true\" viewBox=\"0 0 14 14\"><path d=\"M4 10 10 4M5 4h5v5\" /></svg>",
+    "aiSandbox.type": "AI experiments · In progress",
+    "aiSandbox.desc":
+      "An architecture-led AI lab with planned experiments in RAG pipelines, agentic workflows, local LLMs, fine-tuning, prompt engineering, and multimodal assistants. Projects will follow sound architectural principles and include C4 diagrams created in draw.io.",
+    "aiSandbox.link": "View on GitHub <svg class=\"link-icon\" aria-hidden=\"true\" viewBox=\"0 0 14 14\"><path d=\"M4 10 10 4M5 4h5v5\" /></svg>",
 
     // Experience section
     "experience.eyebrow": "02 / Experience",
@@ -112,11 +116,15 @@ const translations = {
       "Et fokuseret projekt, der viser produktblik, frontend-håndværk og sans for en enkel brugeroplevelse.",
     "speedtrap.link": "Åbn live projekt <svg class=\"link-icon\" aria-hidden=\"true\" viewBox=\"0 0 14 14\"><path d=\"M4 10 10 4M5 4h5v5\" /></svg>",
     "speedtrap.github": "Se på GitHub <svg class=\"link-icon\" aria-hidden=\"true\" viewBox=\"0 0 14 14\"><path d=\"M4 10 10 4M5 4h5v5\" /></svg>",
-    "tilbud.type": "Bachelorprojekt · Netic A/S",
+    "tilbud.type": "Bachelorprojekt · Netic A/S · Feb–jun 2026",
     "tilbud.title": "Tilbudsassistent",
     "tilbud.desc":
-      "Model-agnostisk RAG-arkitektur til at automatisere tilbudsbesvarelser med kvalitet og sporbarhed i fokus.",
+      "Designede og udviklede en model-agnostisk RAG-løsning til automatisering af tilbudsbesvarelser hos Netic. Arbejdede med Python og C#, semantisk søgning i MongoDB Atlas samt chunking- og retrieval-strategier med fokus på outputkvalitet og sporbarhed. Drev teknisk undersøgelse, arkitektur og implementering i et tomandsteam.",
     "tilbud.link": "Tal med mig om projektet <svg class=\"link-icon\" aria-hidden=\"true\" viewBox=\"0 0 14 14\"><path d=\"M4 10 10 4M5 4h5v5\" /></svg>",
+    "aiSandbox.type": "AI-eksperimenter · Under udvikling",
+    "aiSandbox.desc":
+      "Et arkitekturorienteret AI-laboratorium med planlagte eksperimenter inden for RAG-pipelines, agent-workflows, lokale LLM'er, finjustering, prompt engineering og multimodale assistenter. Løsningerne bygges efter solide arkitekturprincipper og dokumenteres med C4-diagrammer i draw.io.",
+    "aiSandbox.link": "Se på GitHub <svg class=\"link-icon\" aria-hidden=\"true\" viewBox=\"0 0 14 14\"><path d=\"M4 10 10 4M5 4h5v5\" /></svg>",
 
     // Experience section
     "experience.eyebrow": "02 / Erfaring",
@@ -272,6 +280,12 @@ class LanguageManager {
     card2.querySelector("h3").textContent = this.t("tilbud.title");
     card2.querySelector(".muted").textContent = this.t("tilbud.desc");
     card2.querySelector(".project-link").innerHTML = this.t("tilbud.link");
+
+    // AI-Sandbox (card 3)
+    const card3 = projectCards[2];
+    card3.querySelector(".project-type").textContent = this.t("aiSandbox.type");
+    card3.querySelector(".muted").textContent = this.t("aiSandbox.desc");
+    card3.querySelector(".project-link").innerHTML = this.t("aiSandbox.link");
 
     // Update experience section
     const expHeading = document.querySelector(
