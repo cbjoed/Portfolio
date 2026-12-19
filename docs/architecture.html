@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#252b2b" />
+    <meta name="description" content="Architecture notes on API platforms, system integration, C4 modeling, and RAG by Casper Emil Bjødstrup." />
+    <link rel="canonical" href="https://cbjoed.com/architecture.html" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Architecture | Casper Emil Bjødstrup</title>
+  </head>
+  <body class="page-body">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="./" aria-label="Casper Emil Bjødstrup, overview">CB<span>.</span></a>
+      <div class="nav-links"><a href="./">Overview</a><a href="./experience.html">Experience</a><a href="./projects.html">Projects</a><a aria-current="page" href="./architecture.html">Architecture</a><a href="./contact.html">Contact</a></div>
+      <span class="nav-location">AARHUS, DK <i aria-hidden="true"></i></span>
+    </nav></header>
+    <main id="main" class="page-main">
+      <p class="page-kicker">03 / Architecture</p>
+      <h1 class="page-title">Make the system understandable before making it bigger.</h1>
+      <p class="page-lede">I use architecture to make boundaries, responsibilities, and change paths visible, from API platforms to retrieval-augmented AI.</p>
+      <div class="page-content">
+        <aside class="page-aside"><p class="aside-label">Methods</p><p class="aside-text">C4 modeling · API contracts · System context · Retrieval design</p><p class="aside-label">Technology</p><p class="aside-text">C# / .NET · Python · Azure · Docker · MongoDB Atlas</p></aside>
+        <div class="content-column">
+          <p class="system-note">The platform sketch below is an illustrative reference view, not a representation of Nobia's internal architecture.</p>
+          <section class="architecture-block" aria-labelledby="platform-heading"><h2 id="platform-heading">API platform &amp; integration</h2><p>A useful starting point for modernizing legacy integrations is to make the consumers, contracts, platform capabilities, and existing systems explicit. Clear boundaries let teams evolve interfaces without hiding the dependencies they still need to manage.</p>
+            <div class="system-map" aria-label="Illustrative API platform context diagram">
+              <div class="system-node"><strong>Business consumers</strong><span>Web apps · Partners · Internal teams</span></div>
+              <div class="system-node system-node--dark"><strong>API platform</strong><span>Contracts · Policies · Observability</span></div>
+              <div class="system-node"><strong>Connected systems</strong><span>Legacy services · Data · Operations</span></div>
+            </div>
+          </section>
+          <section class="architecture-block" aria-labelledby="c4-heading"><h2 id="c4-heading">C4 modeling</h2><p>Context and container views help align technical structure with the people and systems around it. Component views add detail where an implementation decision needs it, without turning every conversation into a code-level tour.</p><div class="tag-list"><span>CONTEXT</span><span>CONTAINERS</span><span>COMPONENTS</span><span>DOCUMENTED DECISIONS</span></div></section>
+          <section class="architecture-block" aria-labelledby="rag-heading"><h2 id="rag-heading">RAG &amp; LLM systems</h2><p>Retrieval quality depends on the full path: source preparation, chunking, indexing, retrieval, model response, and traceability. The bachelor thesis explored these trade-offs in a model-agnostic proposal assistant using Python, C#, and MongoDB Atlas.</p><div class="tag-list"><span>CHUNKING</span><span>SEMANTIC SEARCH</span><span>RETRIEVAL</span><span>OUTPUT QUALITY</span></div></section>
+          <footer class="page-footer"><span>Casper Emil Bjødstrup · Aarhus, DK</span><a href="mailto:cbjoedstrup@gmail.com">GET IN TOUCH ↗</a></footer>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

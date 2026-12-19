@@ -1,20 +1,25 @@
-# Portfolio
+# Casper Emil Bjødstrup | Portfolio
 
-This repository contains a GitHub Pages portfolio homepage.
+Static, multi-page portfolio for GitHub Pages. The overview is served from `/`; detail pages use direct `.html` paths, so they work without a client-side router or server rewrite rules.
 
-## GitHub Pages setup
+## GitHub Pages deployment
 
-1. Go to **Settings → Pages**
-2. Under **Build and deployment**, select:
-   - **Source**: Deploy from a branch
-   - **Branch**: `main`
-   - **Folder**: `/docs`
-3. Save and wait for deployment.
+In **Settings → Pages**, choose **Deploy from a branch**, select `main`, and publish the `/docs` folder. The site is served at `https://cbjoed.com/`.
 
-The homepage is available from:
+## Pages
 
-- `https://cbjoed.com/`
+- `docs/index.html` — viewport-locked desktop overview with a mobile stacking layout
+- `docs/experience.html` — role and education timeline
+- `docs/projects.html` — selected projects and live prototypes
+- `docs/architecture.html` — API platform, C4, and RAG notes
+- `docs/contact.html` — direct contact links
+- `docs/projects/speedtrap.html` — SpeedTrap project detail
 
-The homepage links directly to the live SpeedTrap project:
+## Brand palette
 
-- `https://speed.cbjoed.com/`
+The palette in `docs/styles.css` is Nobia-inspired, not a verified corporate color specification. Replace the `--color-*` values in the `:root` block with approved Nobia brand hex codes when available.
+
+## Profile details to confirm
+
+- Add a verified LinkedIn profile URL to `docs/contact.html` when available; the page contains a source comment marking this spot.
+- The Fitness prototype is linked at `https://fitness.cbjoed.com/` as supplied; confirm it is the intended public URL before launch.
